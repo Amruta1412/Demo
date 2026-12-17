@@ -15,4 +15,4 @@ This Project is developed as part of an Agile Practical assignment to understand
 
 ## Branching Strategy
 - Main:stable code
-- feature branches: Individual Features
+- Feature Branches: Individual Features
